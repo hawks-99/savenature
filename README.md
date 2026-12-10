@@ -1,4 +1,6 @@
 # nature.github.io
 support pocahantas for prez
-SUPPORT POCAHANTAS FOR PRESIDENT- CAMPAIGN RUN BY KEIGO AND TAVY.
-YOU LOST THE GAME
+Pocahontas presidential campaign is run by keigo and tavyn
+before you leave we have one more fun detail
+you lost the game!
+vote for Pocahontas!!!!!!
