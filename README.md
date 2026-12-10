@@ -1,4 +1,4 @@
-# nature.github.io
+# love your nature
 ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─
 Pocahontas presidential campaign is run by keigo and tavyn
 ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─
