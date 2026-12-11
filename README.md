@@ -26,6 +26,7 @@
   <img src="https://cdn.simpleicons.org/discord/5865F2" height="40" alt="discord logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" height="40" alt="twitter logo"  /> 
+  <a href="[’link](https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fx.com%2FPocahontas1569&data=05%7C02%7C146377%40students.laramie1.org%7Cb070bae02bb247d4419908df57bb882d%7C56347f16d49f4e3fb94358f4f164aa30%7C1%7C0%7C639326135101370743%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=t5AYru8bX06i6gHQLpaZ0JMY0isQ2Xyz%2FomAEnOkyQ8%3D&reserved=0)"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" height="40" alt="twitter logo"  /></a>
 </div>
 
 
