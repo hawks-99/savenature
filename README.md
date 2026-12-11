@@ -30,3 +30,8 @@
 
 ###
 
+<div data-importer="image" align="center">
+  <img data-importer="image" height="200" src="https://dyn1.heritagestatic.com/lf?set=path[2%2F0%2F9%2F4%2F2%2F20942666]&call=url[file:product.chain]"  />
+</div>
+
+###
