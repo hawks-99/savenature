@@ -1,10 +1,32 @@
-# love your nature
-─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─
-support Pocahontas and her goal: you can do anything from protesting to donating to simply voting for her in the next election taking place in 2028
-⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─Pocahontas presidential campaign is run by keigo and tavyn
-─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰  ─
-before you leave we have one more fun detail;
-you lost the game!
-─ ⊹ ⊱ ⊰ ⊹ ─⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ─ 
-vote for Pocahontas!!!!!! ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ ─ ⊹ ⊱ ⊰ ⊹ 
+<h1 data-importer="text" align="left">presidential campaign</h1>
+
+###
+
+<p data-importer="text" align="left">My name is Pocahontas and I am running for president with the democratic party<br>https://th.bing.com/th/id/R.46ed5716a676d24e0b9c7a2168b7bfa9?rik=QRxQQx%2fndPU1Wg&pid=ImgRaw&r=0</p>
+
+###
+
+<h2 data-importer="text" align="left">About me</h2>
+
+###
+
+<p data-importer="text" align="left">🍃 stop ai data centers<br>🍁 lower healthcare costs<br>🍀 protect nature</p>
+
+###
+
+<h2 data-importer="text" align="left">find me on</h2>
+
+###
+
+<div data-importer="techs" align="left">
+  <img src="https://cdn.simpleicons.org/instagram/E4405F" height="40" alt="instagram logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/facebook/1877F2" height="40" alt="facebook logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/discord/5865F2" height="40" alt="discord logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" height="40" alt="twitter logo"  />
+</div>
+
+###
 
