@@ -19,7 +19,7 @@
 
 
 <div data-importer="techs" align="left">
-  <img src="https://cdn.simpleicons.org/instagram/E4405F" height="40" alt="instagram logo"  /> https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fshare.google%2FtOG85xCOaE8piAOKm&data=05%7C02%7C146377%40students.laramie1.org%7C6adcde0a482240f92aa808df57b1600c%7C56347f16d49f4e3fb94358f4f164aa30%7C1%7C0%7C639326091464072031%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=17Jt7bl79BaYhw6eZk9w8XotoUMv9bmqE4qpke6dEzw%3D&reserved=0
+  <img src="https://cdn.simpleicons.org/instagram/E4405F" height="40" alt="instagram logo"  /> <a href="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fshare.google%2FtOG85xCOaE8piAOKm&data=05%7C02%7C146377%40students.laramie1.org%7C6adcde0a482240f92aa808df57b1600c%7C56347f16d49f4e3fb94358f4f164aa30%7C1%7C0%7C639326091464072031%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=17Jt7bl79BaYhw6eZk9w8XotoUMv9bmqE4qpke6dEzw%3D&reserved=0"><img src="https://cdn.simpleicons.org/instagram/E4405F" height="40" alt="instagram logo"  /></a>
   <img width="12" />
   <img src="https://cdn.simpleicons.org/facebook/1877F2" height="40" alt="facebook logo"  />
   <img width="12" />
