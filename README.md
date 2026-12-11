@@ -2,7 +2,7 @@
 
 
 
-<p data-importer="text" align="left">My name is Pocahontas and I am running for president with the democratic party<br>https://th.bing.com/th/id/R.46ed5716a676d24e0b9c7a2168b7bfa9?rik=QRxQQx%2fndPU1Wg&pid=ImgRaw&r=0</p>
+<p data-importer="text" align="left">My name is Pocahontas and I am running for president with the democratic party
 
 
 
