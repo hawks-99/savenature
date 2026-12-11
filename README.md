@@ -2,7 +2,9 @@
 
 
 
-<p data-importer="text" align="left”>My name is Pocahontas and I am running for president with the Democratic Party. you can help my campaign by going to rallies, talk in meetings and voting for me in the next election taking place in 2028</h2>
+<p data-importer="text" align="left” > 
+  
+  <p data-importer=“text” align=“left”>my name is Pocahontas and I am running for president with the Democratic Party. you can help my campaign by going to rallies, talk in meetings and voting for me in the next election taking place in 2028</h2>
 
 <h2 data-importer="text" align="left">my goals</h2>
 
