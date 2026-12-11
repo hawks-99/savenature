@@ -10,13 +10,13 @@
 
 <p data-importer="text" align="left">🍃 stop ai data centers<br>🍁 lower healthcare costs<br>🍀 protect nature</p>
 
+<h1 data-importer="text" align="center">Support in the server</h1>
+
+
+<p data-importer="text" align="left">7 voters!<br>One donator!</p>
 
 
 <h2 data-importer="text" align="left">find me on</h2>
-
-<h1 data-importer="text" align="center">Support in the server</h1>
-
-<p data-importer="text" align="left">7 voters!<br>One donator!</p>
 
 
 
